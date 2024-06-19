@@ -21,7 +21,7 @@
 <tr>
 <td>Internet explorer</td>
 <td> Yahoo</td>
-</tr>
+</tr>g 
 <tr>
 <td> Safari</td>
 <td>Google</td>
